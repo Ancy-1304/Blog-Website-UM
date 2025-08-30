@@ -1,0 +1,77 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+  <title>My Blog</title>
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+  <header>
+    <h1>📝 My Personal Blog</h1>
+    <nav>
+      <ul>
+        <li><a href="#post1">Post 1</a></li>
+        <li><a href="#post2">Post 2</a></li>
+        <li><a href="#post3">Post 3</a></li>
+      </ul>
+    </nav>
+  </header>
+
+  <main>
+    <!-- Blog Post 1 -->
+    <article class="post" id="post1">
+      <h2>Life Lessons from Nature</h2>
+      <p class="date">Published on: June 24, 2025</p>
+      <img src="https://deborahbullock.ca/wp-content/uploads/2022/04/Life-Lessons-From-Nature-saying-with-a-woman-and-tree-in-background.jpg" alt="Nature">
+      <p>Nature has so much to teach us. From the patience of trees to the power of the ocean, every element holds a lesson.</p>
+
+      <div class="comments">
+        <h3>Comments</h3>
+        <div id="comments-post1"></div>
+        <input type="text" id="name-post1" placeholder="Your Name">
+        <textarea id="message-post1" placeholder="Your Comment"></textarea>
+        <button onclick="submitComment('post1')">Submit</button>
+      </div>
+    </article>
+
+    <!-- Blog Post 2 -->
+    <article class="post" id="post2">
+      <h2>The Magic of Books</h2>
+      <p class="date">Published on: June 20, 2025</p>
+      <img src="https://media.istockphoto.com/id/1412637153/photo/magic-book-with-open-pages-and-abstract-lights-shining-in-darkness-literature-and-fairytale.jpg?s=612x612&w=0&k=20&c=rc3Bh74ePX8QPGnOi5oeEYOwFaJYsseXu8A0dGFqRzI=" alt="Books">
+      <p>Books are time machines and teleporters. They transport us to different worlds and different minds.</p>
+
+      <div class="comments">
+        <h3>Comments</h3>
+        <div id="comments-post2"></div>
+        <input type="text" id="name-post2" placeholder="Your Name">
+        <textarea id="message-post2" placeholder="Your Comment"></textarea>
+        <button onclick="submitComment('post2')">Submit</button>
+      </div>
+    </article>
+
+    <!-- Blog Post 3 -->
+    <article class="post" id="post3">
+      <h2>Why Coding is the Future</h2>
+      <p class="date">Published on: June 15, 2025</p>
+      <img src="https://images.stockcake.com/public/d/8/a/d8a4f070-2fc9-4728-90a8-df574e2fe820_large/coding-in-progress-stockcake.jpg" alt="Coding">
+      <p>Technology shapes our world. Learning to code opens doors to creativity, innovation, and endless possibilities.</p>
+
+      <div class="comments">
+        <h3>Comments</h3>
+        <div id="comments-post3"></div>
+        <input type="text" id="name-post3" placeholder="Your Name">
+        <textarea id="message-post3" placeholder="Your Comment"></textarea>
+        <button onclick="submitComment('post3')">Submit</button>
+      </div>
+    </article>
+  </main>
+
+  <footer>
+    <p>&copy; 2025 My Blog. All rights reserved.</p>
+  </footer>
+
+  <script src="script.js"></script>
+</body>
+</html>
